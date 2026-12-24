@@ -45,4 +45,13 @@ An 8-bit processor designed using Logisim and Verilog.
 - A control signal conditionally inverts operand B
 - using XOR gates and sets the carry input to
 - implement two's complement subtraction.
-![8-bit Adder](images/8bit-adder-subtractor.png)
+![8-bit Adder-Subtractor](images/8bit-adder-subtractor.png)
+
+## 8-bit ALU Operations
+
+- The circuit performs addition, subtraction, AND, OR
+- NOT, XOR, SHL and SHR operations.
+- A multiplexer is used to select operations.
+- using a shared ripple carry adder.
+- Utilizes previously designed circuits. 
+![8-bit ALU Operations](images/8Bit-ALU-operations.png)
