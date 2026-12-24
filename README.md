@@ -16,8 +16,8 @@ An 8-bit processor designed using Logisim and Verilog.
 - GitHub
 
 ## Development Status
-- [ ] Full adder
-- [ ] 8-bit ripple carry adder
+- [X] Full adder
+- [X] 8-bit ripple carry adder
 - [ ] ALU
 - [ ] Registers
 - [ ] Program counter
@@ -25,3 +25,14 @@ An 8-bit processor designed using Logisim and Verilog.
 - [ ] Control unit
 - [ ] Verilog implementation
 - [ ] Testing and verification
+- 
+## 8-bit Ripple Carry Adder
+
+- The adder consists of eight interconnected 1-bit
+- full adders. Each carry output feeds into the
+- next full adder.
+
+- The circuit supports two 8-bit inputs, a carry
+- input, an 8-bit sum and a carry output.
+
+![8-bit Adder](images/8bit-adder.png)
