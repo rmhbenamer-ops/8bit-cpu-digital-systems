@@ -425,4 +425,207 @@ This file is intended to be loaded by Logisim (http://www.cburch.com/logisim/).
       <a name="labelloc" val="east"/>
     </comp>
   </circuit>
+  <circuit name="ALU8Bit">
+    <a name="circuit" val="ALU8Bit"/>
+    <a name="clabel" val=""/>
+    <a name="clabelup" val="east"/>
+    <a name="clabelfont" val="SansSerif plain 12"/>
+    <wire from="(170,200)" to="(170,270)"/>
+    <wire from="(180,310)" to="(180,380)"/>
+    <wire from="(20,840)" to="(400,840)"/>
+    <wire from="(130,560)" to="(190,560)"/>
+    <wire from="(170,200)" to="(230,200)"/>
+    <wire from="(170,340)" to="(230,340)"/>
+    <wire from="(40,260)" to="(40,650)"/>
+    <wire from="(410,430)" to="(460,430)"/>
+    <wire from="(340,360)" to="(390,360)"/>
+    <wire from="(180,380)" to="(230,380)"/>
+    <wire from="(170,450)" to="(220,450)"/>
+    <wire from="(170,510)" to="(220,510)"/>
+    <wire from="(290,770)" to="(290,780)"/>
+    <wire from="(290,790)" to="(290,800)"/>
+    <wire from="(290,810)" to="(290,820)"/>
+    <wire from="(370,310)" to="(370,320)"/>
+    <wire from="(270,210)" to="(270,230)"/>
+    <wire from="(320,340)" to="(320,360)"/>
+    <wire from="(340,360)" to="(340,510)"/>
+    <wire from="(250,600)" to="(360,600)"/>
+    <wire from="(290,780)" to="(400,780)"/>
+    <wire from="(290,800)" to="(400,800)"/>
+    <wire from="(290,820)" to="(400,820)"/>
+    <wire from="(250,550)" to="(350,550)"/>
+    <wire from="(290,230)" to="(290,770)"/>
+    <wire from="(140,410)" to="(180,410)"/>
+    <wire from="(180,410)" to="(220,410)"/>
+    <wire from="(170,540)" to="(210,540)"/>
+    <wire from="(190,220)" to="(230,220)"/>
+    <wire from="(170,270)" to="(170,300)"/>
+    <wire from="(180,380)" to="(180,410)"/>
+    <wire from="(170,510)" to="(170,540)"/>
+    <wire from="(460,310)" to="(500,310)"/>
+    <wire from="(430,350)" to="(460,350)"/>
+    <wire from="(180,210)" to="(180,310)"/>
+    <wire from="(360,380)" to="(390,380)"/>
+    <wire from="(30,150)" to="(30,830)"/>
+    <wire from="(370,320)" to="(390,320)"/>
+    <wire from="(40,260)" to="(190,260)"/>
+    <wire from="(20,80)" to="(170,80)"/>
+    <wire from="(370,200)" to="(370,310)"/>
+    <wire from="(440,810)" to="(460,810)"/>
+    <wire from="(170,340)" to="(170,450)"/>
+    <wire from="(350,290)" to="(350,330)"/>
+    <wire from="(410,390)" to="(410,430)"/>
+    <wire from="(150,300)" to="(170,300)"/>
+    <wire from="(190,560)" to="(210,560)"/>
+    <wire from="(250,700)" to="(390,700)"/>
+    <wire from="(350,370)" to="(350,550)"/>
+    <wire from="(480,400)" to="(490,400)"/>
+    <wire from="(140,300)" to="(150,300)"/>
+    <wire from="(490,400)" to="(490,650)"/>
+    <wire from="(280,290)" to="(350,290)"/>
+    <wire from="(170,450)" to="(170,510)"/>
+    <wire from="(40,650)" to="(490,650)"/>
+    <wire from="(330,350)" to="(390,350)"/>
+    <wire from="(170,270)" to="(230,270)"/>
+    <wire from="(150,710)" to="(210,710)"/>
+    <wire from="(280,430)" to="(330,430)"/>
+    <wire from="(240,790)" to="(290,790)"/>
+    <wire from="(180,210)" to="(230,210)"/>
+    <wire from="(180,310)" to="(230,310)"/>
+    <wire from="(290,800)" to="(290,810)"/>
+    <wire from="(150,160)" to="(150,300)"/>
+    <wire from="(30,830)" to="(400,830)"/>
+    <wire from="(520,300)" to="(560,300)"/>
+    <wire from="(420,850)" to="(420,870)"/>
+    <wire from="(330,350)" to="(330,430)"/>
+    <wire from="(260,200)" to="(370,200)"/>
+    <wire from="(290,770)" to="(400,770)"/>
+    <wire from="(290,790)" to="(400,790)"/>
+    <wire from="(290,810)" to="(400,810)"/>
+    <wire from="(360,380)" to="(360,600)"/>
+    <wire from="(170,590)" to="(210,590)"/>
+    <wire from="(170,690)" to="(210,690)"/>
+    <wire from="(280,360)" to="(320,360)"/>
+    <wire from="(350,330)" to="(390,330)"/>
+    <wire from="(350,370)" to="(390,370)"/>
+    <wire from="(250,510)" to="(340,510)"/>
+    <wire from="(460,350)" to="(490,350)"/>
+    <wire from="(170,590)" to="(170,690)"/>
+    <wire from="(270,230)" to="(290,230)"/>
+    <wire from="(290,230)" to="(310,230)"/>
+    <wire from="(370,310)" to="(390,310)"/>
+    <wire from="(190,220)" to="(190,260)"/>
+    <wire from="(170,300)" to="(170,340)"/>
+    <wire from="(190,610)" to="(210,610)"/>
+    <wire from="(460,310)" to="(460,350)"/>
+    <wire from="(170,540)" to="(170,590)"/>
+    <wire from="(190,560)" to="(190,610)"/>
+    <wire from="(260,210)" to="(270,210)"/>
+    <wire from="(30,150)" to="(170,150)"/>
+    <wire from="(20,80)" to="(20,840)"/>
+    <wire from="(320,340)" to="(390,340)"/>
+    <comp lib="2" loc="(430,350)" name="Multiplexer">
+      <a name="select" val="3"/>
+      <a name="width" val="8"/>
+    </comp>
+    <comp lib="2" loc="(440,810)" name="Multiplexer">
+      <a name="select" val="3"/>
+    </comp>
+    <comp lib="0" loc="(500,310)" name="Splitter">
+      <a name="fanout" val="8"/>
+      <a name="incoming" val="8"/>
+    </comp>
+    <comp lib="1" loc="(280,360)" name="OR Gate">
+      <a name="width" val="8"/>
+      <a name="inputs" val="2"/>
+    </comp>
+    <comp lib="3" loc="(250,600)" name="Shifter">
+      <a name="shift" val="lr"/>
+    </comp>
+    <comp lib="0" loc="(420,870)" name="Pin">
+      <a name="facing" val="north"/>
+      <a name="width" val="3"/>
+      <a name="tristate" val="false"/>
+      <a name="label" val="OP"/>
+    </comp>
+    <comp lib="1" loc="(280,430)" name="XOR Gate">
+      <a name="width" val="8"/>
+      <a name="inputs" val="2"/>
+    </comp>
+    <comp lib="3" loc="(250,700)" name="Comparator"/>
+    <comp lib="3" loc="(250,550)" name="Shifter"/>
+    <comp lib="0" loc="(140,300)" name="Pin">
+      <a name="width" val="8"/>
+      <a name="tristate" val="false"/>
+      <a name="label" val="A"/>
+    </comp>
+    <comp lib="0" loc="(490,350)" name="Pin">
+      <a name="facing" val="west"/>
+      <a name="output" val="true"/>
+      <a name="width" val="8"/>
+      <a name="label" val="Result"/>
+      <a name="labelloc" val="east"/>
+    </comp>
+    <comp lib="0" loc="(150,160)" name="Splitter">
+      <a name="fanout" val="8"/>
+      <a name="incoming" val="8"/>
+    </comp>
+    <comp loc="(260,200)" name="AdderSubtractor8Bit"/>
+    <comp lib="0" loc="(140,410)" name="Pin">
+      <a name="width" val="8"/>
+      <a name="tristate" val="false"/>
+      <a name="label" val="B"/>
+    </comp>
+    <comp lib="0" loc="(310,230)" name="Pin">
+      <a name="facing" val="west"/>
+      <a name="output" val="true"/>
+      <a name="label" val="Cout"/>
+      <a name="labelloc" val="east"/>
+    </comp>
+    <comp lib="1" loc="(280,290)" name="AND Gate">
+      <a name="width" val="8"/>
+      <a name="inputs" val="2"/>
+    </comp>
+    <comp lib="0" loc="(560,300)" name="Pin">
+      <a name="facing" val="west"/>
+      <a name="output" val="true"/>
+      <a name="label" val="N"/>
+      <a name="labelloc" val="east"/>
+    </comp>
+    <comp lib="1" loc="(250,510)" name="NOT Gate">
+      <a name="width" val="8"/>
+    </comp>
+    <comp lib="0" loc="(390,700)" name="Pin">
+      <a name="facing" val="west"/>
+      <a name="output" val="true"/>
+      <a name="label" val="Z"/>
+      <a name="labelloc" val="east"/>
+    </comp>
+    <comp lib="0" loc="(130,560)" name="Constant">
+      <a name="width" val="3"/>
+    </comp>
+    <comp lib="0" loc="(410,430)" name="Pin">
+      <a name="facing" val="north"/>
+      <a name="width" val="3"/>
+      <a name="tristate" val="false"/>
+      <a name="label" val="OP"/>
+    </comp>
+    <comp lib="0" loc="(460,810)" name="Pin">
+      <a name="facing" val="west"/>
+      <a name="output" val="true"/>
+      <a name="label" val="Carry"/>
+      <a name="labelloc" val="east"/>
+    </comp>
+    <comp lib="0" loc="(460,430)" name="Splitter">
+      <a name="fanout" val="3"/>
+      <a name="incoming" val="3"/>
+    </comp>
+    <comp lib="0" loc="(150,710)" name="Constant">
+      <a name="width" val="8"/>
+      <a name="value" val="0x0"/>
+    </comp>
+    <comp lib="0" loc="(240,790)" name="Constant">
+      <a name="value" val="0x0"/>
+    </comp>
+  </circuit>
 </project>

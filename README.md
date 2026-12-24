@@ -55,3 +55,11 @@ An 8-bit processor designed using Logisim and Verilog.
 - using a shared ripple carry adder.
 - Utilizes previously designed circuits. 
 ![8-bit ALU Operations](images/8Bit-ALU-operations.png)
+
+### ALU Status Flags
+
+The ALU generates four status flags:
+- Zero result , N: Negative result (sign bit)
+- C: Carry-out or shifted-out bit , V: Signed arithmetic overflow
+
+![ALU Status Flags](images/8Bit-ALU-flags.png)
