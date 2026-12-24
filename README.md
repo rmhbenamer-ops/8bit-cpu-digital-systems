@@ -18,8 +18,8 @@ An 8-bit processor designed using Logisim and Verilog.
 ## Development Status
 - [X] Full adder
 - [X] 8-bit ripple carry adder
-- [ ] ALU
-- [ ] Registers
+- [X] ALU
+- [X] Registers
 - [ ] Program counter
 - [ ] Memory
 - [ ] Control unit
@@ -63,3 +63,17 @@ The ALU generates four status flags:
 - C: Carry-out or shifted-out bit , V: Signed arithmetic overflow
 
 ![ALU Status Flags](images/8Bit-ALU-flags.png)
+
+## 8-bit Register
+
+The register is implemented using eight
+D flip-flops and multiplexer feedback.
+
+### Features
+- 8-bit data storage
+- Rising-edge-triggered clock
+- Data retention when load is disabled
+- 
+![1-bit Register](images/1bit-register.png)
+-------------------------------------------
+![8-bit Register](images/8bit-register.png)
