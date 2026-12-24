@@ -25,7 +25,7 @@ An 8-bit processor designed using Logisim and Verilog.
 - [ ] Control unit
 - [ ] Verilog implementation
 - [ ] Testing and verification
-- 
+
 ## 8-bit Ripple Carry Adder
 
 - The adder consists of eight interconnected 1-bit
@@ -36,3 +36,13 @@ An 8-bit processor designed using Logisim and Verilog.
 - input, an 8-bit sum and a carry output.
 
 ![8-bit Adder](images/8bit-adder.png)
+
+
+## 8-bit Adder-Subtractor
+
+- The circuit performs addition and subtraction
+- using a shared ripple carry adder.
+- A control signal conditionally inverts operand B
+- using XOR gates and sets the carry input to
+- implement two's complement subtraction.
+![8-bit Adder](images/8bit-adder-subtractor.png)
