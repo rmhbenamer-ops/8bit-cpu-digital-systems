@@ -138,3 +138,21 @@ supporting various operations and memory
 access.
 
 [Full ISA specification](docs/ISA.md)
+
+
+## Status Flag Register
+
+The processor stores status flags
+using four 1-bit registers.
+
+- Zero (Z)
+- Negative (N)
+- Carry (C)
+- Overflow (V)
+
+Features:
+- Synchronous flag updates
+- Shared load enable
+- Flag preservation between ALU instructions
+
+![Status Register](images/status-registers.png)
