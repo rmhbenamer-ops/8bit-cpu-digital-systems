@@ -89,3 +89,15 @@ registers, providing 32 bits of register storage.
 - Multiplexer-based register read selection
 
 ![Register File](images/register-file.png)
+
+
+## Program Counter (PC)
+
+The 8-bit program counter tracks the current
+instruction memory address.
+
+- Automatic address increment
+- Jump address selection
+- Address wraparound (+1)
+
+![Program Counter](images/program-counter.png)
