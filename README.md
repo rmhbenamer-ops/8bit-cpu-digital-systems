@@ -69,11 +69,23 @@ The ALU generates four status flags:
 The register is implemented using eight
 D flip-flops and multiplexer feedback.
 
-### Features
 - 8-bit data storage
 - Rising-edge-triggered clock
 - Data retention when load is disabled
-- 
+
 ![1-bit Register](images/1bit-register.png)
 -------------------------------------------
 ![8-bit Register](images/8bit-register.png)
+
+
+## Register File
+
+The CPU contains four general-purpose 8-bit
+registers, providing 32 bits of register storage.
+
+- Two independent asynchronous read ports
+- One synchronous write port
+- 2-to-4 decoder for register write selection
+- Multiplexer-based register read selection
+
+![Register File](images/register-file.png)
