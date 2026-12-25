@@ -1,0 +1,5 @@
+LDI R0, 5
+LDI R1, 1
+SUB R0, R0, R1
+JNZ 2
+HALT

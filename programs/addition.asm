@@ -1,0 +1,5 @@
+LDI R0, 12
+LDI R1, 5
+ADD R2, R0, R1
+ST R2, 16
+HALT

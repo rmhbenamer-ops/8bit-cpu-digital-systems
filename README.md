@@ -130,3 +130,11 @@ separate instruction and data memory.
 ![Instruction ROM](images/instruction-ROM.png)
 
 ![Data RAM](images/data-RAM.png)
+
+## Instruction Set Architecture (ISA)
+
+The processor implements a custom 16-instruction ISA
+supporting various operations and memory
+access.
+
+[Full ISA specification](docs/ISA.md)
