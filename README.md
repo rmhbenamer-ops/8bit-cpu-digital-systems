@@ -97,7 +97,36 @@ The 8-bit program counter tracks the current
 instruction memory address.
 
 - Automatic address increment
-- Jump address selection
+- Address selection
 - Address wraparound (+1)
 
 ![Program Counter](images/program-counter.png)
+
+## Instruction Register (IR)
+
+The 16-bit Instruction Register tracks the operation
+Registers of interest, designated register and remaining bits.
+
+- Automatic address increment
+- Jump address selection
+- Address wraparound (+1)
+
+![Instruction Register](images/instruction-register.png)
+
+## Memory Architecture
+
+The processor uses a Harvard architecture with
+separate instruction and data memory.
+
+### ROM
+- 16-bit instruction width
+- Asynchronous instruction reads
+
+### RAM
+- 8-bit data width
+- Synchronous writes
+- Asynchronous reads
+
+![Instruction ROM](images/instruction-ROM.png)
+
+![Data RAM](images/data-RAM.png)

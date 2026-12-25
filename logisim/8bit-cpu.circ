@@ -5,7 +5,13 @@ This file is intended to be loaded by Logisim (http://www.cburch.com/logisim/).
   <lib desc="#Gates" name="1"/>
   <lib desc="#Plexers" name="2"/>
   <lib desc="#Arithmetic" name="3"/>
-  <lib desc="#Memory" name="4"/>
+  <lib desc="#Memory" name="4">
+    <tool name="ROM">
+      <a name="contents">addr/data: 8 8
+0
+</a>
+    </tool>
+  </lib>
   <lib desc="#I/O" name="5"/>
   <lib desc="#Base" name="6">
     <tool name="Text Tool">
@@ -1133,6 +1139,211 @@ This file is intended to be loaded by Logisim (http://www.cburch.com/logisim/).
       <a name="facing" val="north"/>
       <a name="tristate" val="false"/>
       <a name="label" val="CLK"/>
+    </comp>
+  </circuit>
+  <circuit name="InstructionRegister">
+    <a name="circuit" val="InstructionRegister"/>
+    <a name="clabel" val=""/>
+    <a name="clabelup" val="east"/>
+    <a name="clabelfont" val="SansSerif plain 12"/>
+    <wire from="(480,120)" to="(600,120)"/>
+    <wire from="(210,260)" to="(320,260)"/>
+    <wire from="(480,130)" to="(590,130)"/>
+    <wire from="(340,140)" to="(340,170)"/>
+    <wire from="(480,140)" to="(580,140)"/>
+    <wire from="(290,120)" to="(330,120)"/>
+    <wire from="(420,170)" to="(420,260)"/>
+    <wire from="(170,190)" to="(170,220)"/>
+    <wire from="(590,130)" to="(590,150)"/>
+    <wire from="(350,260)" to="(390,260)"/>
+    <wire from="(290,120)" to="(290,210)"/>
+    <wire from="(580,140)" to="(580,180)"/>
+    <wire from="(480,150)" to="(570,150)"/>
+    <wire from="(420,170)" to="(440,170)"/>
+    <wire from="(570,210)" to="(600,210)"/>
+    <wire from="(460,230)" to="(480,230)"/>
+    <wire from="(330,210)" to="(330,250)"/>
+    <wire from="(450,230)" to="(460,230)"/>
+    <wire from="(390,300)" to="(530,300)"/>
+    <wire from="(260,140)" to="(340,140)"/>
+    <wire from="(160,220)" to="(170,220)"/>
+    <wire from="(570,150)" to="(570,210)"/>
+    <wire from="(590,150)" to="(600,150)"/>
+    <wire from="(460,160)" to="(460,230)"/>
+    <wire from="(340,230)" to="(340,250)"/>
+    <wire from="(250,190)" to="(250,270)"/>
+    <wire from="(480,90)" to="(480,110)"/>
+    <wire from="(430,180)" to="(430,210)"/>
+    <wire from="(210,170)" to="(210,260)"/>
+    <wire from="(290,210)" to="(330,210)"/>
+    <wire from="(260,110)" to="(260,140)"/>
+    <wire from="(260,140)" to="(260,230)"/>
+    <wire from="(580,180)" to="(600,180)"/>
+    <wire from="(390,260)" to="(420,260)"/>
+    <wire from="(290,80)" to="(290,120)"/>
+    <wire from="(190,170)" to="(210,170)"/>
+    <wire from="(440,170)" to="(440,210)"/>
+    <wire from="(390,260)" to="(390,300)"/>
+    <wire from="(480,90)" to="(490,90)"/>
+    <wire from="(260,230)" to="(340,230)"/>
+    <wire from="(350,180)" to="(430,180)"/>
+    <wire from="(330,120)" to="(330,170)"/>
+    <wire from="(250,270)" to="(320,270)"/>
+    <wire from="(250,190)" to="(320,190)"/>
+    <wire from="(250,270)" to="(250,390)"/>
+    <wire from="(190,180)" to="(320,180)"/>
+    <comp lib="0" loc="(600,150)" name="Pin">
+      <a name="facing" val="west"/>
+      <a name="output" val="true"/>
+      <a name="width" val="2"/>
+      <a name="label" val="Register Two"/>
+      <a name="labelloc" val="east"/>
+    </comp>
+    <comp lib="0" loc="(450,230)" name="Splitter">
+      <a name="facing" val="north"/>
+      <a name="incoming" val="16"/>
+      <a name="bit1" val="0"/>
+      <a name="bit2" val="0"/>
+      <a name="bit3" val="0"/>
+      <a name="bit4" val="0"/>
+      <a name="bit5" val="0"/>
+      <a name="bit6" val="0"/>
+      <a name="bit7" val="0"/>
+      <a name="bit8" val="1"/>
+      <a name="bit9" val="1"/>
+      <a name="bit10" val="1"/>
+      <a name="bit11" val="1"/>
+      <a name="bit12" val="1"/>
+      <a name="bit13" val="1"/>
+      <a name="bit14" val="1"/>
+      <a name="bit15" val="1"/>
+    </comp>
+    <comp lib="0" loc="(460,160)" name="Splitter">
+      <a name="fanout" val="5"/>
+      <a name="incoming" val="16"/>
+      <a name="bit1" val="0"/>
+      <a name="bit2" val="0"/>
+      <a name="bit3" val="0"/>
+      <a name="bit4" val="0"/>
+      <a name="bit5" val="0"/>
+      <a name="bit6" val="1"/>
+      <a name="bit7" val="1"/>
+      <a name="bit8" val="2"/>
+      <a name="bit9" val="2"/>
+      <a name="bit10" val="3"/>
+      <a name="bit11" val="3"/>
+      <a name="bit12" val="4"/>
+      <a name="bit13" val="4"/>
+      <a name="bit14" val="4"/>
+      <a name="bit15" val="4"/>
+    </comp>
+    <comp lib="0" loc="(600,210)" name="Pin">
+      <a name="facing" val="west"/>
+      <a name="output" val="true"/>
+      <a name="width" val="4"/>
+      <a name="label" val="Operation Code"/>
+      <a name="labelloc" val="east"/>
+    </comp>
+    <comp lib="0" loc="(480,230)" name="Pin">
+      <a name="facing" val="west"/>
+      <a name="output" val="true"/>
+      <a name="width" val="16"/>
+      <a name="label" val="Q"/>
+      <a name="labelloc" val="east"/>
+    </comp>
+    <comp lib="0" loc="(160,220)" name="Pin">
+      <a name="width" val="16"/>
+      <a name="tristate" val="false"/>
+      <a name="label" val="D"/>
+    </comp>
+    <comp lib="0" loc="(260,110)" name="Pin">
+      <a name="facing" val="south"/>
+      <a name="tristate" val="false"/>
+      <a name="label" val="Reset"/>
+    </comp>
+    <comp loc="(350,180)" name="Register8Bit"/>
+    <comp lib="0" loc="(490,90)" name="Pin">
+      <a name="facing" val="west"/>
+      <a name="output" val="true"/>
+      <a name="width" val="6"/>
+      <a name="label" val="Remaining Bits"/>
+      <a name="labelloc" val="east"/>
+    </comp>
+    <comp lib="0" loc="(170,190)" name="Splitter">
+      <a name="incoming" val="16"/>
+      <a name="bit1" val="0"/>
+      <a name="bit2" val="0"/>
+      <a name="bit3" val="0"/>
+      <a name="bit4" val="0"/>
+      <a name="bit5" val="0"/>
+      <a name="bit6" val="0"/>
+      <a name="bit7" val="0"/>
+      <a name="bit8" val="1"/>
+      <a name="bit9" val="1"/>
+      <a name="bit10" val="1"/>
+      <a name="bit11" val="1"/>
+      <a name="bit12" val="1"/>
+      <a name="bit13" val="1"/>
+      <a name="bit14" val="1"/>
+      <a name="bit15" val="1"/>
+    </comp>
+    <comp lib="0" loc="(290,80)" name="Pin">
+      <a name="facing" val="south"/>
+      <a name="tristate" val="false"/>
+      <a name="label" val="Load"/>
+    </comp>
+    <comp lib="0" loc="(530,300)" name="Pin">
+      <a name="facing" val="west"/>
+      <a name="output" val="true"/>
+      <a name="width" val="8"/>
+      <a name="label" val="Immediate"/>
+      <a name="labelloc" val="east"/>
+    </comp>
+    <comp lib="0" loc="(250,390)" name="Pin">
+      <a name="facing" val="north"/>
+      <a name="tristate" val="false"/>
+      <a name="label" val="CLK"/>
+    </comp>
+    <comp loc="(350,260)" name="Register8Bit"/>
+    <comp lib="0" loc="(600,180)" name="Pin">
+      <a name="facing" val="west"/>
+      <a name="output" val="true"/>
+      <a name="width" val="2"/>
+      <a name="label" val="Designated Register"/>
+      <a name="labelloc" val="east"/>
+    </comp>
+    <comp lib="0" loc="(600,120)" name="Pin">
+      <a name="facing" val="west"/>
+      <a name="output" val="true"/>
+      <a name="width" val="2"/>
+      <a name="label" val="Register One"/>
+      <a name="labelloc" val="east"/>
+    </comp>
+  </circuit>
+  <circuit name="InstructionROM">
+    <a name="circuit" val="InstructionROM"/>
+    <a name="clabel" val=""/>
+    <a name="clabelup" val="east"/>
+    <a name="clabelfont" val="SansSerif plain 12"/>
+    <wire from="(140,210)" to="(190,210)"/>
+    <wire from="(330,210)" to="(400,210)"/>
+    <comp lib="4" loc="(330,210)" name="ROM">
+      <a name="dataWidth" val="16"/>
+      <a name="contents">addr/data: 8 16
+1234 abcd 5678 ffff
+</a>
+    </comp>
+    <comp lib="0" loc="(400,210)" name="Pin">
+      <a name="facing" val="west"/>
+      <a name="output" val="true"/>
+      <a name="width" val="16"/>
+      <a name="label" val="Q"/>
+      <a name="labelloc" val="east"/>
+    </comp>
+    <comp lib="0" loc="(140,210)" name="Pin">
+      <a name="width" val="8"/>
+      <a name="tristate" val="false"/>
+      <a name="label" val="A"/>
     </comp>
   </circuit>
 </project>
