@@ -191,3 +191,31 @@ Features:
 - Status flag update control
 
 ![Control Unit](images/control-unit.png)
+
+
+## CPU Integration and Verification
+
+The custom 8-bit CPU was integrated and tested in Logisim.
+
+### Components
+
+- 8-bit data
+- 16-bit instruction format
+- Custom 16-instruction ISA
+- Four general-purpose 8-bit registers
+- Eight-operation ALU
+- Zero, Negative, Carry and Overflow flags
+- 256 × 16-bit instruction ROM
+- 256 × 8-bit data RAM
+- Two-phase fetch-execute finite state machine
+
+### Program Verification
+
+| Program | Expected Result | Status |
+|---|---|---|
+| Addition | 12 + 5 = 17, stored in RAM | Passed |
+| Countdown | Count from 5 to 0 using conditional branching | Passed |
+
+The processor successfully demonstrated all operations.
+
+![Complete CPU](images/complete-CPU.png)
