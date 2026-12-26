@@ -20,9 +20,9 @@ An 8-bit processor designed using Logisim and Verilog.
 - [X] 8-bit ripple carry adder
 - [X] ALU
 - [X] Registers
-- [ ] Program counter
-- [ ] Memory
-- [ ] Control unit
+- [X] Program counter
+- [X] Memory
+- [X] Control unit
 - [ ] Verilog implementation
 - [ ] Testing and verification
 
