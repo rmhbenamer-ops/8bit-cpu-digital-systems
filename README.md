@@ -178,3 +178,16 @@ the instruction execution cycle.
 - Asynchronous reset
 
 ![Execution Controller](images/execution-controller.png)
+
+## Control Unit
+
+The control unit coordinates instruction execution.
+
+Features:
+- 16-instruction decoding
+- Write control
+- Operation selection
+- Write-back source selection
+- Status flag update control
+
+![Control Unit](images/control-unit.png)
