@@ -7,7 +7,7 @@ An 8-bit processor designed using Logisim and Verilog.
 - Design an 8-bit arithmetic logic unit (ALU).
 - Implement registers and a program counter.
 - Implement a memory and control.
-- Verify hardware functionality using Vivado testbenches.
+- Verify hardware functionality using Vivado tests.
 
 ## Technologies
 - Logisim Evolution
@@ -156,3 +156,25 @@ Features:
 - Flag preservation between ALU instructions
 
 ![Status Register](images/status-registers.png)
+
+## Opcode Decoder
+
+The opcode decoder translates a 4-bit opcode
+into 16  instructions.
+
+Features:
+- 4-to-16 one-hot instruction decoding
+- ALU instruction identification
+
+![Opcode Decoder](images/opcode-decoder.png)
+
+## Execution Controller
+
+A finite state machine controls
+the instruction execution cycle.
+
+- Two-phase FETCH and EXECUTE operation
+- Persistent HALT state
+- Asynchronous reset
+
+![Execution Controller](images/execution-controller.png)
