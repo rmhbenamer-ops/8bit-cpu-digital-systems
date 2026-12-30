@@ -54,4 +54,4 @@ assign FlagsWE = ISALU & EXECUTE;
 
 assign WB_SEL = {LD, LDI};
 
-endmodule
+endmodul
