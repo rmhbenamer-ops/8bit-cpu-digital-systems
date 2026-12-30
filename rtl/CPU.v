@@ -66,7 +66,7 @@ ALU8Bit A4(
     .B(B),
     .OP(ALUOP),
     .Result(Result),
-    .Z(ALU_Z),
+    .z(ALU_Z),
     .Carry(ALU_C),
     .Overflow(ALU_V),
     .N(ALU_N)
@@ -88,10 +88,10 @@ StatusRegister A5(
 
 DataRAM A6(
     .Address(Immediate),
-    .WriteData(A),
+    .WD(A),
     .WE(MemWE),
     .CLK(CLK),
-    .ReadData(ReadData)
+    .RD(ReadData)
 );
 
 ControlUnit A7(
