@@ -1,9 +1,14 @@
 module RegisterFile(
 
-    input EW, CLK, Reset,
-    input [1:0] WA, RAA, RAB,
-    input [7:0] WD,
-    output reg [7:0] A, B
+       input EW, CLK, Reset,
+       input [1:0] WA, RAA, RAB,
+       input [7:0] WD,
+       output reg [7:0] A, B,
+       output [7:0] DebugR0,
+       output [7:0] DebugR1,
+       output [7:0] DebugR2,
+       output [7:0] DebugR3
+
 );
 
 wire Load0, Load1, Load2, Load3;
@@ -65,5 +70,10 @@ always @(*) begin
         default: B = 8'b0;
     endcase
 end
+
+assign DebugR0 = R0;
+assign DebugR1 = R1;
+assign DebugR2 = R2;
+assign DebugR3 = R3;
 
 endmodule

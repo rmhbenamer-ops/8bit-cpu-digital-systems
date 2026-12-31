@@ -1,6 +1,16 @@
 module CPU(
     input CLK, Reset,
-    output Halted
+    output Halted,
+
+    output [7:0] DebugPC,
+    output [15:0] DebugIR,
+    output [7:0] DebugALU,
+    output [7:0] DebugR0,
+    output [7:0] DebugR1,
+    output [7:0] DebugR2,
+    output [7:0] DebugR3,
+    output [7:0] DebugRAM,
+    output [3:0] DebugFlags
 );
 
 wire [7:0] PC;
@@ -58,7 +68,11 @@ RegisterFile A3(
     .RAB(RT),
     .WD(WriteData),
     .A(A),
-    .B(B)
+    .B(B),
+    .DebugR0(DebugR0),
+    .DebugR1(DebugR1),
+    .DebugR2(DebugR2),
+    .DebugR3(DebugR3)
 );
 
 ALU8Bit A4(
@@ -118,5 +132,11 @@ always @(*) begin
         default: WriteData = 8'b0;
     endcase
 end
+
+assign DebugPC = PC;
+assign DebugIR = IR;
+assign DebugALU = Result;
+assign DebugRAM = ReadData;
+assign DebugFlags = {Z, N, C, V};
 
 endmodule
