@@ -219,3 +219,9 @@ The custom 8-bit CPU was integrated and tested in Logisim.
 The processor successfully demonstrated all operations.
 
 ![Complete CPU](images/complete-CPU.png)
+
+## RTL Architecture
+
+The CPU's RTL architecture was elaborated using AMD Vivado.
+
+![CPU RTL Schematic](docs/rtl-schematic.png)
