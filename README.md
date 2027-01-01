@@ -23,7 +23,7 @@ An 8-bit processor designed using Logisim and Verilog.
 - [X] Program counter
 - [X] Memory
 - [X] Control unit
-- [ ] Verilog implementation
+- [X] Verilog implementation
 - [ ] Testing and verification
 
 ## 8-bit Ripple Carry Adder
@@ -225,3 +225,12 @@ The processor successfully demonstrated all operations.
 The CPU's RTL architecture was elaborated using AMD Vivado.
 
 ![CPU RTL Schematic](docs/rtl-schematic.png)
+
+## Verification and Testing
+
+- **Logisim Testing:** Completed successfully.
+- **Verilog Compilation and Elaboration:** Completed.
+- **RTL Synthesis:** Completed using AMD Vivado.
+- **Hardware Utilization:** [Utilization Report](docs/utilization.rpt).
+- **RTL Simulation:** Pending due to an unresolved Vivado XSim startup issue. Testbenches implemented but not yet verified.
+- **FPGA Deployment:** Not performed.

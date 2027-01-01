@@ -3,6 +3,7 @@
   <component name="ProjectModuleManager">
     <modules>
       <module fileurl="file://$PROJECT_DIR$/.idea/8bit-cpu-digital-systems.iml" filepath="$PROJECT_DIR$/.idea/8bit-cpu-digital-systems.iml" />
+      <module fileurl="file://$PROJECT_DIR$/CPU8Bit/CPU8Bit.iml" filepath="$PROJECT_DIR$/CPU8Bit/CPU8Bit.iml" />
     </modules>
   </component>
 </project>
